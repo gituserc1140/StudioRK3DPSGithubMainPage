@@ -6,6 +6,7 @@ Low-poly, photogrammetric-style 3D models and 3D printing & E Commerce!
 [![Thangs](https://img.shields.io/badge/Thangs-Explore%20models-5143ff?style=for-the-badge)](https://thangs.com/designer/StudioRK3DPS)
 [![Instagram](https://img.shields.io/badge/Instagram-%40rk3dps-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rk3dps/)
 [![TikTok](https://img.shields.io/badge/TikTok&TiktokShop-%40studiork3dps-000000?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@studiork3dps)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-%40STUDIORK3DPS--YT-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@StudioRK3DPS-yt)
 [![Beacons](https://img.shields.io/badge/Beacons-Visit%20profile-7b61ff?style=for-the-badge)](https://beacons.ai/studiork3dps)
 [![Etsy](https://img.shields.io/badge/Etsy-Visit%20shop-f56400?style=for-the-badge&logo=etsy&logoColor=white)](https://www.etsy.com/uk/shop/StudioRK3DPS?etsrc=sdt)
 [![Shopify](https://img.shields.io/badge/Shopify-Visit%20shop-7ab55c?style=for-the-badge&logo=shopify&logoColor=white)](https://rkstudio3dps.myshopify.com/)
